@@ -1,0 +1,11 @@
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\config\CorsConfig.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\controller\BikeController.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\dto\BikeResponse.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\AvailableState.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\BikeState.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\ElectricBike.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\InUseState.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\MaintenanceState.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\model\ReservedState.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\RentalApplication.java
+C:\Users\dulce\Documents\Codex\2026-04-24\sistema-de-alquiler-de-bicicletas-el\backend\src\main\java\com\urbanbikerental\service\BikeRentalService.java

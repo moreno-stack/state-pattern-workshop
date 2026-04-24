@@ -1,0 +1,13 @@
+com\urbanbikerental\controller\BikeController.class
+com\urbanbikerental\model\ReservedState.class
+com\urbanbikerental\controller\BikeController$Action.class
+com\urbanbikerental\model\BikeState.class
+com\urbanbikerental\RentalApplication.class
+com\urbanbikerental\config\CorsConfig$1.class
+com\urbanbikerental\model\MaintenanceState.class
+com\urbanbikerental\config\CorsConfig.class
+com\urbanbikerental\model\AvailableState.class
+com\urbanbikerental\dto\BikeResponse.class
+com\urbanbikerental\model\ElectricBike.class
+com\urbanbikerental\model\InUseState.class
+com\urbanbikerental\service\BikeRentalService.class

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de bicicletas electricas</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Movilidad urbana</p>
+                <h1>Sistema de alquiler de bicicletas electricas</h1>
+            </div>
+            <div class="hero-panel">
+                <img class="hero-bike-image" src="./assets/electric-bike-hero.svg" alt="Ilustracion de bicicleta electrica">
+            </div>
+        </section>
+
+        <section class="toolbar">
+            <div>
+                <h2>Flota activa</h2>
+                <p>Selecciona una bicicleta y ejecuta acciones segun su estado.</p>
+            </div>
+            <button id="reloadButton" class="primary-button" type="button">Actualizar</button>
+        </section>
+
+        <section id="statusMessage" class="status-box">Cargando bicicletas...</section>
+
+        <section id="bikeGrid" class="bike-grid"></section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
